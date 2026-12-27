@@ -7,7 +7,7 @@ import CheckNumbers from './CheckNumbers.vue';
 const props = defineProps<{
   gameSlug: string;
   gameName: string;
-  color: string;
+  color: 'green' | 'purple' | 'blue';
 }>();
 
 const {

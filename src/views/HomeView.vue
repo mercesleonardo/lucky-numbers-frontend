@@ -51,7 +51,7 @@ const getGameDetails = (gameSlug: string) => {
         para criar jogos únicos e personalizados do seu jeito.
       </p>
       <p class="text-base text-gray-300 text-center mb-8 font-semibold">
-        Experimente, simule e aumente suas chances de sorte!
+        Gere jogos únicos, com dezenas menos apostadas, para dividir o prêmio com menos gente se ganhar.
       </p>
 
       <!-- Seção de Regras e Limites -->

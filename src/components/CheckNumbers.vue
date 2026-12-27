@@ -84,7 +84,7 @@ const colorClasses = {
           <h3 class="text-xl font-bold text-green-400 mb-4">{{ checkResult.message }}</h3>
           <div class="space-y-4">
             <div v-for="contest in checkResult.contests" :key="contest.draw_number" class="bg-gray-700 p-4 rounded-lg">
-              <p>Concurso <span class="font-bold">{{ contest.draw_number }}</span> ({{ new Date(contest.draw_date).toLocaleDateString('pt-BR') }})</p>
+              <p>Concurso <span class="font-bold">{{ contest.draw_number }}</span> ({{ new Date(contest.draw_date).toLocaleDateString('pt-BR', { timeZone: 'UTC' }) }})</p>
               <div v-if="contest.prizes && contest.prizes.length > 0">
                 <p>Parabéns! Você acertou os números para a faixa de prêmio principal.</p>
               </div>

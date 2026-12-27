@@ -17,9 +17,9 @@ const { gamesInfo } = useLottery();
 const navItems = computed(() => {
   const items = [{ name: 'Home', routeName: 'home' }];
   if (gamesInfo.value) {
-    for (const slug in gamesInfo.value.supported_games) {
+    for (const [slug, game] of Object.entries(gamesInfo.value.supported_games)) {
       items.push({
-        name: gamesInfo.value.supported_games[slug].name,
+        name: game.name,
         routeName: slug,
       });
     }
