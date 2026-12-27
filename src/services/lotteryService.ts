@@ -18,12 +18,6 @@ export const lotteryService = {
     return response.data
   },
 
-  // Verificar se concurso existe
-  async contestExists(gameSlug: string, drawNumber: number) {
-    const response = await api.get(`/contests/exists/${gameSlug}/${drawNumber}`)
-    return response.data
-  },
-
   // Verificar números do usuário
   async checkNumbers(gameSlug: string, numbers: number[]) {
     const response = await api.post(`/contests/check-numbers/${gameSlug}`, {
